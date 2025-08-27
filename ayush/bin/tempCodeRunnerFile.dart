@@ -1,0 +1,11 @@
+// var result = Swap.swap(12, 14);
+  // print("a = ${result[0]}, b = ${result[1]}");
+  // print(wh.rr("H E E L L    l o"));
+  // a.assertion(16);
+  // List<int> nums = [1, 2, 3, 44, 44];
+  // sp.looping(nums);
+  // String ocs = "aello";
+  // print(' Rune is ${ocs[0].runes}');
+  // mp.ds_map();
+  // Set<int> aaa = {1, 2, 3, 4, 5, 6, 6, 7, 7};
+  // printing(aaa);
